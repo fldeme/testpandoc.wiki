@@ -10,7 +10,7 @@ Version: **1.0**
 
 ## Table of Contents
 
-[1. Process](https://github.com/fldeme/testpandoc/wiki/Azure-Policy-Process/_edit#1-process)  
+[1. Process](https://github.com/fldeme/testpandoc/wiki/Azure-Policy-Process#1-process)  
 [1. Azure Policy Compliance](https://github.com/fldeme/testpandoc/wiki/Azure-Policy-Process/_edit#2-azure-policy-compliance)  
 [2.1. Effects](https://github.com/fldeme/testpandoc/wiki/Azure-Policy-Process/_edit#21-effects)  
 [2.2. Remediate non-compliant resources](https://github.com/fldeme/testpandoc/wiki/Azure-Policy-Process/_edit#22-remediate-non-compliant-resources)  
